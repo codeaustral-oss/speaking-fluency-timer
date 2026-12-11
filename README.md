@@ -1,5 +1,7 @@
 # Speaking Fluency Timer & WPM / Filler-Word Analyzer
 
+[![CI](https://github.com/codeaustral-oss/speaking-fluency-timer/actions/workflows/ci.yml/badge.svg)](https://github.com/codeaustral-oss/speaking-fluency-timer/actions/workflows/ci.yml)
+
 **Live Practice Booth:** https://codeaustral-oss.github.io/speaking-fluency-timer/
 
 Zero-dependency browser speaking timer and transcript analyzer built for **IELTS Part 2**, **TOEFL Independent Speaking**, **DELE B2/C1**, and **STAR job interviews**.
