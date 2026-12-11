@@ -1,0 +1,12 @@
+{
+  "name": "speaking-fluency-timer",
+  "version": "1.0.0",
+  "description": "Zero-dependency IELTS, TOEFL, DELE & interview speaking timer with live WPM pacing and multi-language filler-word analyzer.",
+  "type": "module",
+  "main": "calc.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "homepage": "https://codeaustral-oss.github.io/speaking-fluency-timer/"
+}
